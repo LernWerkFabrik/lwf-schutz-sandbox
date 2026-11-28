@@ -1,0 +1,13 @@
+{
+  "name": "lwf-delegation-test",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kleines Testprojekt für Prüfungsbewertung und Prüfungssitzungen",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
